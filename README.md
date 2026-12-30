@@ -54,6 +54,8 @@ The Spell Tome is designed around a Seeed Studio XIAO RP2040 to make it easy to 
 
 The bottom PCB holds all the electronics, meaning the schematics only refer to the bottom PCB. Buttons and RGB LED parts are flat so that the handheld stays slim overall.
 
+ECAD Forge · [Bottom board schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fbitshiftcrazy%2Fspell_tome%2Fblob%2Fmain%2Fspell_tome_bottom.kicad_sch&view=schematic) · [Bottom board PCB](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fbitshiftcrazy%2Fspell_tome%2Fblob%2Fmain%2Fspell_tome_bottom.kicad_pcb&view=pcb)
+
 <p align="center">
   <img src="pics/spell_tome_bottom.jpg" width="700">
 </p>
