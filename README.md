@@ -132,6 +132,10 @@ Print the buttons without supports.
 
 ### Assembly Notes
 
+Before fitting the cover, check the four button positions on the [bottom PCB](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fbitshiftcrazy%2Fspell_tome%2Fblob%2Fmain%2Fspell_tome_bottom.kicad_pcb&view=pcb).
+The [schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fbitshiftcrazy%2Fspell_tome%2Fblob%2Fmain%2Fspell_tome_bottom.kicad_sch&view=schematic) maps UP to SW1 (GPIO26), DOWN to SW4 (GPIO27), SELECT to SW3 (GPIO28) and BACK to SW5 (GPIO29).
+SW2 is the power slider.
+
 - you can find golden screws that pass the vibe check if you look for jewellery screws
 - I printed the buttons in white PLA, but it's probably more comfy to use TPU and prettier with something shiny
 - depending on how thick you want that thing to be, you can also use longer standoffs and put the batteries between the sandwich layers
